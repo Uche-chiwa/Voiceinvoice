@@ -1,0 +1,32 @@
+# Only the VoiceInvoice project lives in this repository.
+# Unrelated work kept in the same folder on this computer:
+/portfolio/
+/*.png
+/*.jpg
+/*.jpeg
+
+# Build output and tool caches
+build/
+.dart_tool/
+node_modules/
+supabase/.temp/
+*.log
+
+# Machine-specific and secret files (none of these should ever be committed)
+.env
+.env.*
+local.properties
+key.properties
+*.keystore
+*.jks
+.claude/settings.local.json
+
+# Editors and OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local app settings (copy app/env.example.json)
+app/env.json

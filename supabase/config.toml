@@ -1,0 +1,15 @@
+# Supabase CLI settings, used by deploy-ai.cmd to deploy Edge Functions.
+project_id = "voiceinvoice"
+
+[functions.voice-parse]
+# Only signed-in users can call it (they'd otherwise spend the AI key).
+verify_jwt = true
+
+[functions.ai-summary]
+verify_jwt = true
+
+[functions.voice-transcribe]
+verify_jwt = true
+
+[functions.delete-account]
+verify_jwt = true

@@ -1,0 +1,6 @@
+# Upload only the finished web build (built on this PC by deploy-web.cmd).
+/*
+!/build
+/build/*
+!/build/web
+!/vercel.json

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VoiceInvoice · Showcase</title>
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="showcase.css">
+</head>
+<body>
+  <!-- The stage is drawn at a fixed size (1920×1080, or 1080×1920 in
+       vertical mode) and scaled to fit the window, so recordings look the
+       same on any screen. -->
+  <div id="stage" class="stage">
+    <div class="glow"></div>
+
+    <header class="brandbar">
+      <span class="wordmark">VoiceInvoice</span>
+      <span class="series" id="seriesName">How we built it</span>
+    </header>
+
+    <section class="panel" id="panel" title="Click: next step · Right-click: previous">
+      <div class="ep-tag"><span id="epNumber">EP 01</span><span class="dot">•</span><span id="epCount">1 / 12</span></div>
+      <h1 id="epTitle">Title</h1>
+      <p class="ep-sub" id="epSub"></p>
+
+      <ol class="steps" id="steps"></ol>
+
+      <div class="behind" id="behind">
+        <div class="behind-label">Under the hood</div>
+        <div class="chips" id="chips"></div>
+      </div>
+    </section>
+
+    <div class="phone-area">
+      <div class="phone" id="phone">
+        <div class="phone-btn left a"></div>
+        <div class="phone-btn left b"></div>
+        <div class="phone-btn left c"></div>
+        <div class="phone-btn right"></div>
+        <div class="screen">
+          <div class="statusbar">
+            <span class="clock" id="clock">9:41</span>
+            <span class="island"></span>
+            <span class="status-icons">
+              <svg viewBox="0 0 18 12" width="18" height="12" aria-hidden="true"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+              <svg viewBox="0 0 16 12" width="16" height="12" aria-hidden="true"><path d="M8 2.2c2.3 0 4.4.9 6 2.4l1.2-1.3A10.3 10.3 0 0 0 8 .4C5.2.4 2.7 1.5.8 3.3L2 4.6a8.6 8.6 0 0 1 6-2.4Zm0 3.6c1.3 0 2.5.5 3.4 1.3l1.2-1.3A6.8 6.8 0 0 0 8 4c-1.8 0-3.4.7-4.6 1.8l1.2 1.3c.9-.8 2.1-1.3 3.4-1.3Zm0 3.5c-.5 0-1 .2-1.3.5L8 11.6l1.3-1.8c-.3-.3-.8-.5-1.3-.5Z"/></svg>
+              <span class="battery"><span class="level"></span></span>
+            </span>
+          </div>
+          <div class="app-wait" id="appWait"><span class="spinner"></span>Starting the app…</div>
+          <iframe id="app" title="VoiceInvoice app"
+            allow="microphone; clipboard-read; clipboard-write; web-share; fullscreen"></iframe>
+          <div class="homebar"><span></span></div>
+        </div>
+      </div>
+      <div class="caption" id="caption"><span id="captionText"></span></div>
+    </div>
+
+    <footer class="lower">
+      <span id="footerLine">Voice-first invoicing for people who sell goods</span>
+    </footer>
+  </div>
+
+  <!-- Operator controls: only visible while the mouse moves, hidden in
+       recording mode (press C). -->
+  <nav class="controls" id="controls">
+    <button data-act="prevEp" title="Previous episode ( [ )">⏮</button>
+    <button data-act="prev" title="Previous step ( ← )">◀</button>
+    <button data-act="next" title="Next step ( → )">▶</button>
+    <button data-act="nextEp" title="Next episode ( ] )">⏭</button>
+    <span class="sep"></span>
+    <button data-act="layout" title="Layout: landscape / phone only / vertical ( L )">▭</button>
+    <button data-act="theme" title="Light / dark ( T )">◐</button>
+    <button data-act="reload" title="Reload the app ( R )">↻</button>
+    <button data-act="record" title="Recording mode: hide these controls ( C )">●</button>
+    <button data-act="help" title="Shortcuts ( ? )">?</button>
+  </nav>
+
+  <div class="help" id="help" hidden>
+    <div class="help-card">
+      <h2>Shortcuts</h2>
+      <p class="hint">Keys only work when the page has focus. After using the app, click the background (not the phone) first.</p>
+      <dl>
+        <dt>→ / ←</dt><dd>Next / previous step (or click / right-click the text panel)</dd>
+        <dt>] / [</dt><dd>Next / previous episode</dd>
+        <dt>1 – 9, 0</dt><dd>Jump to episode 1–10</dd>
+        <dt>L</dt><dd>Layout: landscape · phone only · vertical (Reels / TikTok)</dd>
+        <dt>T</dt><dd>Light / dark background</dd>
+        <dt>K</dt><dd>Show / hide the caption under the phone</dd>
+        <dt>R</dt><dd>Reload the app inside the phone</dd>
+        <dt>C</dt><dd>Recording mode (hide the control bar)</dd>
+        <dt>?</dt><dd>This help</dd>
+      </dl>
+      <p class="hint">App address: add <code>?app=http://localhost:8080</code> to the page address to use the local build instead of the live site.</p>
+      <button data-act="help">Close</button>
+    </div>
+  </div>
+
+  <script src="episodes.js"></script>
+  <script src="showcase.js"></script>
+</body>
+</html>

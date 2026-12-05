@@ -1,0 +1,989 @@
+{
+  "@@locale": "en",
+  "iAgreeTo": "I agree to the",
+  "termsOfService": "Terms of Service",
+  "and": "and",
+  "privacyPolicy": "Privacy Policy",
+  "termsDraftNote": "Test version. This is a draft to be reviewed before a public launch.",
+  "numberNotAllowed": "This number can't receive codes yet. While the app is being tested, each number has to be added in Twilio first.",
+  "methodCash": "Cash",
+  "methodTransfer": "Transfer",
+  "methodPos": "POS",
+  "methodMobileMoney": "Mobile money",
+  "paymentUnpaid": "Unpaid",
+  "paymentPartlyPaid": "Partly paid",
+  "paymentPaid": "Paid",
+  "payment": "Payment",
+  "recordPayment": "Record payment",
+  "amountReceived": "Amount received",
+  "amountPaid": "Amount paid",
+  "balanceDue": "Balance due",
+  "balanceDueAmount": "Balance due: {amount}",
+  "@balanceDueAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "fullBalance": "Full balance · {amount}",
+  "@fullBalance": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "paidWith": "Paid with",
+  "note": "Note",
+  "moreThanBalance": "That's more than the balance of {amount}",
+  "@moreThanBalance": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "removePaymentConfirm": "Remove this {amount} payment?",
+  "@removePaymentConfirm": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "remove": "Remove",
+  "whoOwesYou": "Who owes you",
+  "totalOwed": "{amount} owed in total",
+  "@totalOwed": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "nobodyOwesYou": "Nobody owes you money right now. Well done!",
+  "edit": "Edit",
+  "moreOptions": "More options",
+  "searchCustomers": "Search saved customers",
+  "removeCustomer": "Remove customer",
+  "walkInNote": "No customer added. This sale will show as a walk-in customer.",
+  "invoiceUpdated": "Invoice updated",
+  "moreThanYesterday": "{amount} more than yesterday",
+  "@moreThanYesterday": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "lessThanYesterday": "{amount} less than yesterday",
+  "@lessThanYesterday": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "sameAsYesterday": "Same as yesterday",
+  "last7Days": "Last 7 days",
+  "unfinishedInvoice": "Unfinished invoice",
+  "itemsCount": "{count, plural, =1{1 item} other{{count} items}}",
+  "@itemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "continueLabel": "Continue",
+  "moreUnfinished": "+{count} more",
+  "@moreUnfinished": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "open": "Open",
+  "invoiceHeading": "INVOICE",
+  "date": "Date",
+  "status": "Status",
+  "billTo": "Bill to",
+  "walkInCustomerOnInvoice": "Walk-in customer",
+  "thankYou": "Thank you for your business!",
+  "madeWith": "Made with VoiceInvoice",
+  "scanToCheck": "Scan to check this invoice",
+  "print": "Print",
+  "downloadPdf": "Download PDF",
+  "share": "Share",
+  "sendOnWhatsApp": "Send on WhatsApp",
+  "whatsAppMessage": "Hello {customer}, here is your invoice {number} from {business}. Total: {total}. Thank you!",
+  "@whatsAppMessage": {
+    "placeholders": {
+      "customer": {
+        "type": "String"
+      },
+      "number": {
+        "type": "String"
+      },
+      "business": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "couldNotOpenWhatsApp": "Couldn't open WhatsApp on this device",
+  "customer": "Customer",
+  "items": "Items",
+  "editItem": "Edit item",
+  "itemName": "Item name",
+  "quantity": "Quantity",
+  "noItemsYet": "No items yet. Tap a product below or add an item.",
+  "quickAdd": "Tap to add",
+  "subtotal": "Subtotal",
+  "generateInvoice": "Generate invoice",
+  "saveChanges": "Save changes",
+  "statusDraft": "Draft",
+  "statusGenerated": "Generated",
+  "statusShared": "Shared",
+  "statusArchived": "Archived",
+  "draftSavedAutomatically": "Draft · saved as you go",
+  "issuedOn": "Issued {date}",
+  "@issuedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "invoiceReady": "Invoice {number} is ready",
+  "@invoiceReady": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "addAtLeastOneItem": "Add at least one item first",
+  "chooseCustomer": "Choose customer",
+  "search": "Search",
+  "addNewCustomer": "Add new customer",
+  "lineTotal": "Line total",
+  "quantityTimesPrice": "{quantity} × {price}",
+  "@quantityTimesPrice": {
+    "placeholders": {
+      "quantity": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "invalidQuantityPositive": "Enter a number bigger than 0",
+  "fromYourProducts": "From your products",
+  "settings": "Settings",
+  "signOutConfirm": "Sign out of VoiceInvoice on this device?",
+  "signedInAs": "Signed in as {account}",
+  "@signedInAs": {
+    "placeholders": {
+      "account": {
+        "type": "String"
+      }
+    }
+  },
+  "selectOne": "Select one",
+  "invoiceCodeNote": "NB: Your invoices are numbered like {number}. The code comes from your business name and can't be changed.",
+  "@invoiceCodeNote": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "appTitle": "VoiceInvoice",
+  "loginTitle": "Welcome",
+  "loginSubtitle": "Make invoices with your voice",
+  "usePhoneNumber": "Use phone number",
+  "continueWithGoogle": "Continue with Google",
+  "signInNotConnected": "Sign-in is not connected yet. Add the Supabase keys to turn it on.",
+  "signInFailed": "Could not sign in. Please try again.",
+  "networkError": "No internet connection. Please try again.",
+  "tooManyAttempts": "Too many tries. Please wait a little and try again.",
+  "enterPhoneTitle": "Enter your phone number",
+  "enterPhoneSubtitle": "We'll text you a code to confirm it's you.",
+  "sendCode": "Send code",
+  "enterCodeTitle": "Enter the 6-digit code",
+  "codeSentTo": "Sent to {phone}",
+  "@codeSentTo": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "verify": "Verify",
+  "resendCode": "Resend code",
+  "resendIn": "Resend code in {seconds}s",
+  "@resendIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "codeInvalid": "That code is wrong or has expired",
+  "signOut": "Sign out",
+  "businessSetupTitle": "Set up your business",
+  "businessSetupSubtitle": "Customers see this on every invoice.",
+  "verifiedAtSignIn": "Verified when you signed in",
+  "greetingMorning": "Good morning",
+  "greetingAfternoon": "Good afternoon",
+  "greetingEvening": "Good evening",
+  "createInvoice": "Create an invoice",
+  "shortcuts": "Shortcuts",
+  "business": "Business",
+  "today": "Today",
+  "recentInvoices": "Recent invoices",
+  "noInvoicesYet": "Your invoices will show here.",
+  "businessProfile": "Business profile",
+  "businessName": "Business name",
+  "phoneNumber": "Phone number",
+  "businessPhone": "Business phone number",
+  "change": "Change",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "optional": "(optional)",
+  "moreDetails": "More shop details",
+  "shopAddress": "Shop address",
+  "businessType": "Business type",
+  "businessTypeProvisions": "Provisions & foodstuff",
+  "businessTypeFashion": "Fashion & clothing",
+  "businessTypeElectronics": "Phones & electronics",
+  "businessTypeBeauty": "Beauty & cosmetics",
+  "businessTypeBuilding": "Building materials",
+  "businessTypeFood": "Food & drinks",
+  "businessTypePharmacy": "Pharmacy & health",
+  "businessTypeOther": "Other",
+  "storefrontPhoto": "Shop photo",
+  "storefrontPhotoHint": "Also used as your profile picture",
+  "certificatePhoto": "Certificate of ownership",
+  "certificatePhotoHint": "Used to verify your business",
+  "addPhoto": "Add photo",
+  "changePhoto": "Change photo",
+  "fieldRequired": "Please fill this",
+  "invalidPhone": "This phone number is not correct",
+  "invalidPrice": "Enter a correct price",
+  "invalidQuantity": "Enter a correct number",
+  "todaySales": "Today's sales",
+  "outstandingDebts": "Money people owe you",
+  "newInvoice": "New invoice",
+  "customers": "Customers",
+  "products": "Products",
+  "addProduct": "Add product",
+  "editProduct": "Edit product",
+  "productName": "Product name",
+  "pricePerUnit": "Price per unit (₦)",
+  "unit": "Unit",
+  "quantityInStock": "Quantity in stock",
+  "noProductsYet": "No products yet. Add the things you sell.",
+  "productExists": "{name} is already in your products",
+  "@productExists": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "perUnit": "per {unit}",
+  "@perUnit": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "inStock": "{quantity} in stock",
+  "@inStock": {
+    "placeholders": {
+      "quantity": {
+        "type": "String"
+      }
+    }
+  },
+  "addCustomer": "Add customer",
+  "editCustomer": "Edit customer",
+  "customerName": "Customer name",
+  "referenceAuto": "A reference number is created automatically",
+  "referenceLabel": "Reference: {reference}",
+  "@referenceLabel": {
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "noCustomersYet": "No customers yet.",
+  "walkInCustomer": "Walk-in Customer",
+  "phoneBelongsTo": "This phone number belongs to {name}",
+  "@phoneBelongsTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "similarCustomer": "You already have a customer called {name}. Save anyway?",
+  "@similarCustomer": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "saveAnyway": "Save anyway",
+  "deleteConfirm": "Delete {name}?",
+  "@deleteConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "somethingWentWrong": "Something went wrong. Please try again.",
+  "speak": "Speak",
+  "done": "Done",
+  "addItem": "Add item",
+  "total": "Total",
+  "voiceNeedsInternet": "Voice needs internet. You can type instead.",
+  "comingSoon": "Coming soon",
+  "syncUpToDate": "All changes backed up",
+  "syncSyncing": "Backing up…",
+  "syncPending": "{count, plural, =1{1 change waiting to back up} other{{count} changes waiting to back up}}",
+  "@syncPending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "syncOffline": "Offline. Your changes are saved on this device.",
+  "syncFailed": "Backup paused. It will try again.",
+  "updateReady": "A new version is ready",
+  "update": "Update",
+  "later": "Later",
+  "speakItems": "Speak items",
+  "voiceTitle": "Say what you sold",
+  "voiceExample": "For example: “Two bags of rice for 40,000 and three tins of milk, 500 each”",
+  "voiceTapToSpeak": "Tap the mic and speak",
+  "voiceListening": "Listening… tap to stop",
+  "voiceHeard": "What I heard. You can correct it.",
+  "voiceTypeHint": "Or type it here",
+  "voiceItemsFound": "Items found",
+  "voiceNoItems": "No items yet. Say how many, the item and the price.",
+  "voiceCheckThis": "Check this",
+  "voiceAddPrice": "Add a price",
+  "voiceAddItems": "{count, plural, =0{Add items} =1{Add 1 item} other{Add {count} items}}",
+  "voiceItemsAdded": "{count, plural, =1{1 item added} other{{count} items added}}",
+  "voiceUnsupported": "Voice doesn’t work in this browser. Use Chrome, or type below.",
+  "voiceMicBlocked": "Allow the microphone for this site, then tap the mic again.",
+  "voiceNoMic": "No microphone found.",
+  "voiceNoSpeech": "I didn’t hear anything. Tap the mic and try again.",
+  "voiceError": "Voice stopped. Tap the mic to try again.",
+  "@voiceAddItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@voiceItemsAdded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "voiceCreateInvoice": "{count, plural, =0{Create invoice} =1{Create invoice with 1 item} other{Create invoice with {count} items}}",
+  "@voiceCreateInvoice": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "signUpTitle": "Create your account",
+  "signUpSubtitle": "Make invoices with your voice. Free to try.",
+  "logInTitle": "Welcome back",
+  "logInSubtitle": "Log in to see your invoices.",
+  "yourName": "Your name",
+  "emailLabel": "Email",
+  "passwordLabel": "Password",
+  "passwordHint": "At least 6 characters",
+  "showPassword": "Show password",
+  "hidePassword": "Hide password",
+  "createAccount": "Create account",
+  "logIn": "Log in",
+  "orDivider": "or",
+  "haveAccount": "Already have an account?",
+  "newHere": "New here?",
+  "createOne": "Create an account",
+  "invalidEmail": "Enter a valid email address",
+  "passwordTooShort": "Use at least 6 characters",
+  "wrongPassword": "Wrong email or password",
+  "emailTaken": "This email already has an account. Log in instead.",
+  "checkEmail": "Check your email to confirm your account, then log in.",
+  "voiceChecking": "Checking the list…",
+  "voiceCheckedByAi": "Checked by AI",
+  "byContinuing": "By continuing, you agree to the",
+  "tourSpeakTitle": "Talk to make an invoice",
+  "tourSpeakBody": "Tap Speak and say what you sold, like “two bags of rice for 40k”. The list fills in as you talk.",
+  "tourProductsTitle": "Save what you sell",
+  "tourProductsBody": "Add your products and prices once. Then voice and quick-add fill in the prices for you.",
+  "tourOwedTitle": "See who owes you",
+  "tourOwedBody": "Tap here to see every customer who hasn’t paid in full.",
+  "tourMenuTitle": "Settings and tips",
+  "tourMenuBody": "Your business details, sign out, and these tips again are here.",
+  "tourNext": "Next",
+  "tourSkip": "Skip",
+  "tourDone": "Got it",
+  "tourStepOf": "Tip {step} of {count}",
+  "showTipsAgain": "Show tips again",
+  "@tourStepOf": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "voiceRecording": "Recording",
+  "voiceHearingYou": "Hearing you…",
+  "voiceWaiting": "Speak now…",
+  "voiceSilencePrompt": "Speak into the mic so we can make your list.",
+  "summaryTitle": "Your day so far",
+  "summaryNoSales": "No sales yet today.",
+  "summarySold": "You sold {amount} today from {count, plural, =1{1 invoice} other{{count} invoices}}.",
+  "summarySameAsYesterday": "Same as yesterday.",
+  "summaryMoreThanYesterday": "That's {amount} more than yesterday.",
+  "summaryLessThanYesterday": "That's {amount} less than yesterday.",
+  "summaryCameIn": "{amount} came in from customers today.",
+  "summaryOwedTotal": "Customers owe you {amount} in total.",
+  "summaryTopDebtor": "{name} owes the most: {amount}, {days, plural, =0{since today} =1{for 1 day} other{for {days} days}}.",
+  "summaryBestSeller": "Your best seller this week is {name} ({quantity}).",
+  "summaryLowStock": "{name} is running low: {quantity} left.",
+  "summaryStartHint": "Tap Speak to make your first invoice of the day.",
+  "summaryByAi": "Written by AI at {time}",
+  "summaryOnDevice": "From your records",
+  "summaryWriting": "Writing a friendlier version…",
+  "summaryReadAloud": "Read aloud",
+  "summaryStopReading": "Stop reading",
+  "summaryRefresh": "Write it again",
+  "@summarySold": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@summaryMoreThanYesterday": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "@summaryLessThanYesterday": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "@summaryCameIn": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "@summaryOwedTotal": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "@summaryTopDebtor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "@summaryBestSeller": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "quantity": {
+        "type": "String"
+      }
+    }
+  },
+  "@summaryLowStock": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "quantity": {
+        "type": "String"
+      }
+    }
+  },
+  "@summaryByAi": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "remind": "Remind",
+  "remindTitle": "Remind {name}",
+  "overdue": "Overdue",
+  "owedFor": "{days, plural, =0{owed since today} =1{owed for 1 day} other{owed for {days} days}}",
+  "remindedAgo": "{days, plural, =0{Reminded today} =1{Reminded yesterday} other{Reminded {days} days ago}}",
+  "invoicesCount": "{count, plural, =1{1 invoice} other{{count} invoices}}",
+  "reminderLanguage": "Message language",
+  "languageEnglish": "English",
+  "languagePidgin": "Pidgin",
+  "reminderMessageLabel": "Message (you can change it)",
+  "addPaymentDetailsHint": "Add your bank details so reminders tell customers how to pay.",
+  "addBankDetails": "Add bank details",
+  "reminderNoPhone": "No phone number saved for {name}. WhatsApp will ask who to send it to.",
+  "copyMessage": "Copy message",
+  "messageCopied": "Message copied",
+  "reminderOpened": "Reminder opened in WhatsApp",
+  "debtNudge": "{name} has owed you {amount} for {days} days.",
+  "reminderGreeting": "Hello {name}, this is {business}.",
+  "reminderOwe": "A friendly reminder that you still owe {amount} for {invoices}.",
+  "reminderOneInvoice": "invoice {number} ({date})",
+  "reminderManyInvoices": "{count} invoices ({numbers})",
+  "reminderPayBy": "You can pay by transfer to {bank} {account} ({accountName}).",
+  "reminderThanks": "Thank you!",
+  "howCustomersPay": "How customers pay you",
+  "howCustomersPayHint": "Shown on payment reminders so customers know where to send money.",
+  "bankName": "Bank",
+  "accountNumber": "Account number",
+  "accountName": "Account name",
+  "accountNumberInvalid": "Account numbers have 10 digits",
+  "@remindTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@owedFor": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "@remindedAgo": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "@invoicesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@reminderNoPhone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@debtNudge": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "@reminderGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "business": {
+        "type": "String"
+      }
+    }
+  },
+  "@reminderOwe": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "invoices": {
+        "type": "String"
+      }
+    }
+  },
+  "@reminderOneInvoice": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "@reminderManyInvoices": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "numbers": {
+        "type": "String"
+      }
+    }
+  },
+  "@reminderPayBy": {
+    "placeholders": {
+      "bank": {
+        "type": "String"
+      },
+      "account": {
+        "type": "String"
+      },
+      "accountName": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsTitle": "Notifications",
+  "notificationsUnread": "{count, plural, =1{1 new notification} other{{count} new notifications}}",
+  "dailySummaryTitle": "Your day · {date}",
+  "writtenByAiShort": "Written by AI",
+  "popUpOffer": "Get a pop-up at 7 pm with your summary while VoiceInvoice is open in your browser.",
+  "allowPopUps": "Allow pop-ups",
+  "tourBellTitle": "Your day, every evening",
+  "tourBellBody": "At 7 pm a summary of your sales, payments and debts arrives here. Tap the bell any time to see today so far.",
+  "@notificationsUnread": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@dailySummaryTitle": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryDayNoSales": "No sales that day.",
+  "summaryDaySold": "You sold {amount} from {count, plural, =1{1 invoice} other{{count} invoices}}.",
+  "summaryDaySame": "Same as the day before.",
+  "summaryDayMore": "That's {amount} more than the day before.",
+  "summaryDayLess": "That's {amount} less than the day before.",
+  "summaryDayCameIn": "{amount} came in from customers.",
+  "@summaryDaySold": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@summaryDayMore": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "@summaryDayLess": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "@summaryDayCameIn": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "voiceTranscribing": "Writing down what you said…",
+  "voiceTranscribeOffline": "Couldn’t reach the voice service. Check your internet, or type what you sold.",
+  "voiceTranscribeBusy": "The voice service is busy. Try again in a minute, or type what you sold.",
+  "voiceTranscribeFailed": "Couldn’t write that down. Tap the mic and try again, or type it.",
+  "forgotPassword": "Forgot password?",
+  "resetTitle": "Reset your password",
+  "resetSubtitle": "Enter your email. We’ll send you a link to choose a new password.",
+  "sendLink": "Send link",
+  "resetSent": "We sent a link to {email}. Open it on this phone, in this browser, to choose a new password.",
+  "@resetSent": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "checkSpam": "Can’t find it? Check your spam folder.",
+  "backToLogIn": "Back to log in",
+  "newPasswordTitle": "Choose a new password",
+  "newPasswordSubtitle": "You’ll use it with {email} to log in.",
+  "@newPasswordSubtitle": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "newPasswordLabel": "New password",
+  "savePassword": "Save password",
+  "passwordSaved": "Password changed",
+  "accountSection": "Account",
+  "changePassword": "Change password",
+  "changeEmail": "Change email",
+  "changeEmailSubtitle": "We’ll send a link to the new email. Your email changes when you open it.",
+  "currentEmail": "Now: {email}",
+  "@currentEmail": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "newEmailLabel": "New email",
+  "emailChangeSent": "We sent a link to {email}. Open it to finish changing your email.",
+  "@emailChangeSent": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "emailChangeBothNote": "You may also get an email at your current address asking you to approve the change.",
+  "emailUnchanged": "This is already your email",
+  "emailInUse": "Another account already uses this email.",
+  "deleteAccount": "Delete account",
+  "deleteAccountFailed": "Couldn’t delete your account. Check your internet and try again.",
+  "signOutTitle": "Sign out?",
+  "signOutMessage": "You can log back in any time. Your records stay saved to your account.",
+  "deleteAccountTitle": "Delete your account?",
+  "deleteAccountMessage": "You’ll lose everything in VoiceInvoice, for good. This can’t be undone, and we can’t get it back for you.",
+  "deleteLosesProfile": "Your business profile and bank details",
+  "deleteLosesInvoices": "Every invoice and receipt",
+  "deleteLosesCustomers": "Your customers and what they owe you",
+  "deleteLosesProducts": "Your products and stock",
+  "deleteLosesPayments": "Payments and daily reports",
+  "deleteAcknowledge": "I understand I’ll lose everything",
+  "deleteEverything": "Delete everything",
+  "deleteAccountHint": "Removes your business and all its records",
+  "loginSection": "Login",
+  "editBusiness": "Edit business",
+  "chooseBank": "Choose your bank",
+  "chooseBankFirst": "Choose the bank for this account",
+  "searchBanks": "Search banks",
+  "useTypedBank": "Use “{bank}”",
+  "@useTypedBank": {
+    "placeholders": {
+      "bank": {
+        "type": "String"
+      }
+    }
+  },
+  "accountNameNeeded": "Enter the name on the account",
+  "accountNameHint": "Type the name exactly as your bank shows it, so customers can check before they pay.",
+  "reportToday": "Today so far",
+  "reportYesterday": "Yesterday",
+  "dailyReport": "Daily report",
+  "close": "Close",
+  "dailyReportsTitle": "Daily reports",
+  "dailyReportsSubtitle": "A note for each day. Tap one to read it all.",
+  "tapToAdd": "Tap to add",
+  "reports": "Reports",
+  "periodThisWeek": "This week",
+  "periodLastWeek": "Last week",
+  "periodThisMonth": "This month",
+  "periodLastMonth": "Last month",
+  "periodPickDates": "Pick dates",
+  "periodCustomName": "Picked dates",
+  "comparedSameDaysLastWeek": "the same days last week",
+  "comparedWeekBefore": "the week before",
+  "comparedSameDaysLastMonth": "the same days last month",
+  "comparedMonthBefore": "the month before",
+  "comparedDaysBefore": "{days, plural, =1{the day before} other{the {days} days before}}",
+  "@comparedDaysBefore": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "changeUp": "{percent}% up on {than}",
+  "@changeUp": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "than": {
+        "type": "String"
+      }
+    }
+  },
+  "changeDown": "{percent}% down on {than}",
+  "@changeDown": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "than": {
+        "type": "String"
+      }
+    }
+  },
+  "changeSame": "Same as {than}",
+  "@changeSame": {
+    "placeholders": {
+      "than": {
+        "type": "String"
+      }
+    }
+  },
+  "changeNoneBefore": "No sales {than} to compare with",
+  "@changeNoneBefore": {
+    "placeholders": {
+      "than": {
+        "type": "String"
+      }
+    }
+  },
+  "statSales": "Sales",
+  "statInvoices": "Invoices",
+  "statAverage": "Average sale",
+  "statCollected": "Money collected",
+  "statUnpaid": "Not yet paid",
+  "salesByDay": "Sales by day",
+  "salesByWeek": "Sales by week",
+  "bestSellersTitle": "Best sellers",
+  "topCustomersTitle": "Top customers",
+  "lowStockTitle": "Running low",
+  "invoicesTitle": "Invoices",
+  "noSalesInPeriod": "No sales in this period yet.",
+  "customerOwes": "Owes {amount}",
+  "@customerOwes": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "customerAllPaid": "All paid",
+  "stockLeft": "{quantity} left",
+  "@stockLeft": {
+    "placeholders": {
+      "quantity": {
+        "type": "String"
+      }
+    }
+  },
+  "soldQuantity": "{quantity} sold",
+  "@soldQuantity": {
+    "placeholders": {
+      "quantity": {
+        "type": "String"
+      }
+    }
+  },
+  "weekOf": "Week of {date}",
+  "@weekOf": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "chartBar": "{date}: {amount}, {count, plural, =1{1 invoice} other{{count} invoices}}",
+  "@chartBar": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "downloadReport": "Download report",
+  "reportPdfOption": "PDF report",
+  "downloadPdfHint": "To print, share on WhatsApp or keep",
+  "reportCsvOption": "Spreadsheet (CSV)",
+  "downloadCsvHint": "Every invoice, for Excel or your accountant",
+  "downloadFailed": "Couldn’t make the file. Try again.",
+  "reportPdfTitle": "Sales report",
+  "reportMadeOn": "Made with VoiceInvoice on {date}",
+  "@reportMadeOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "colDate": "Date",
+  "colWeekOf": "Week of",
+  "colInvoice": "Invoice",
+  "colCustomer": "Customer",
+  "colTotal": "Total",
+  "colBalance": "Balance",
+  "colTotalNaira": "Total (NGN)",
+  "colPaidNaira": "Paid (NGN)",
+  "colBalanceNaira": "Balance (NGN)",
+  "colTotalRow": "Total",
+  "colItem": "Item",
+  "colQuantity": "Quantity",
+  "colBought": "Bought"
+}
